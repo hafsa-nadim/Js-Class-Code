@@ -193,17 +193,178 @@
 //     alert('Its an Odd Number 🔴');
 // }
 
-let name = prompt("Enter Your Name: ");
-let fname = prompt("Enter Your Father Name: ");
-let age = prompt("Enter Your Age: ");
-let idNo = prompt("Enter Your Id No: ");
-let course = prompt("Enter Your Course Name: ");
-let img = prompt('Enter the correct image URL:');
+// let name = prompt("Enter Your Name: ");
+// let fname = prompt("Enter Your Father Name: ");
+// let age = prompt("Enter Your Age: ");
+// let idNo = prompt("Enter Your Id No: ");
+// let course = prompt("Enter Your Course Name: ");
+// let img = prompt('Enter the correct image URL:');
 
-document.write("<center><font size='20' color='orange' face='Arial'>Prompt User Data :-</font><br><br>");
-document.write("<b>Profile: </b> <br>" , `<img src='${img}' height='100' width='100'/>` , "<br><br>");
-document.write("<b>Name: </b>" , name , "<br><br>");
-document.write("<b>Father Name: </b>" , fname , "<br><br>");
-document.write("<b>Age: </b>" , age , "<br><br>");
-document.write("<b>Id No: </b>" , idNo , "<br><br>");
-document.write("<b>Course: </b>" , course , "<br><br></center>");
+// document.write("<center><font size='20' color='orange' face='Arial'>Prompt User Data :-</font><br><br>");
+// document.write("<b>Profile: </b> <br>" , `<img src='${img}' height='100' width='100'/>` , "<br><br>");
+// document.write("<b>Name: </b>" , name , "<br><br>");
+// document.write("<b>Father Name: </b>" , fname , "<br><br>");
+// document.write("<b>Age: </b>" , age , "<br><br>");
+// document.write("<b>Id No: </b>" , idNo , "<br><br>");
+// document.write("<b>Course: </b>" , course , "<br><br></center>");
+
+// There are 3 numbers of arrgumnet in our sweet alert
+//  text , tittle , icon
+// if we provide 1 arrgumnet its consider as "text"
+// if we provide 2 arrgumnet the first one consider as "title" and 2nd one will be the "text"
+// // if we provide 3 arrgumnet the first one consider as "title" and 2nd one will be the "text" nad the third one willbe "icon"
+
+// swal('This is my sweet Alert!');
+
+// swal('Attention Here 🔴' , 'Our Sales are Live Now , UpTo 50% off');
+
+// swal('Are you sure ?' , 'You wanted to delete your all files ?' , 'warning');
+
+// success , warning , error , info
+
+// swal("" , 'This is a text' , 'success');
+
+// swal({
+//     text: "Welcome to the digital world" ,
+//     title: "Nova App" , 
+//     icon: 'success'
+// })
+
+// swal({
+//     title: 'Are You Sure?',
+//     text: 'Once deleted, you will not be able to recover this imaginary file!',
+//     icon: 'warning', 
+//     buttons: [true , true],
+//     dangerMode: true
+// })
+// .then((code)=>{
+//   if(code){
+//     swal({
+//         text: 'Poof! Your imaginary file has been deleted!' , 
+//         icon: 'success'
+//     })
+//   }
+// else{
+//     swal('Your imaginary file is safe!')
+// }
+// });
+
+// swal({
+//     title: 'What is your name ?',
+//     content: 'input'
+// })
+// .then((value)=>{
+//   swal('Your Name is: ' , value)
+// })
+
+
+// swal.fire('Hello Pakistan');
+
+// swal.fire({
+//     title: 'Oopss...',
+//     text: 'Something Went Wrong!',
+//     icon: 'error', 
+//     footer: '<a href="#">Why do I have this issue?</a>'
+// });
+
+// swal.fire({
+//     imageUrl: 'https://shorturl.at/MSVok',
+//     imageHeight: '400' ,
+//     imageWidth: '400',
+//     imageAlt: 'Dev Theme'
+// })
+
+// swal.fire({
+//     title: 'Welcome to My Website',
+//     text: "A beautiful, responsive, customizable, accessible (WAI-ARIA) replacement for JavaScript's popup boxes",
+//      imageUrl: 'image-removebg-preview.png',
+//      imageHeight: '100',
+//      imageWidth: '100',
+//      background: 'rgb(255, 217, 234)',
+//      confirmButtonText: 'Sure',
+//      confirmButtonColor: 'rgb(255, 114, 178)', 
+//      color: 'purple'
+// })
+
+// swal.fire({
+//     title: 'Custom width, padding, color, background.', 
+//     background: "url('https://media.istockphoto.com/id/846462408/vector/wood-texture.jpg?s=612x612&w=0&k=20&c=-51aKtGuc28K3qrsQsT22qZx7HHnBpf1k7YtUhHasAE=')", 
+//     color: 'rgb(20, 200, 220)', 
+//     confirmButtonText: 'Done',
+//     confirmButtonColor: 'rgb(31, 136, 157)', 
+//     width:'500',
+//     padding: '50', 
+//     backdrop:`
+//     rgba(122, 189, 222, 0.4)
+//     url("./cloud.gif")
+//     no-repeat
+//     left top
+//     -100px
+//     `, 
+//     draggable: true
+// })
+
+// let studsName = ['Erum' , 'Hafsa' , 'Tahira' , 'fatima' , 'uroosa' , 'ayesha' , 'maryam' , 'eshal' , 'aiza' , 'maheen' , 'rameen'];
+// console.log(studsName.length);
+
+// console.log('My Fav Stud Name is:',studsName[8]);
+
+// with () => method
+// without () = properties
+
+// let arr = ['Rameen' , 23 , 346298 , true , 'rameen67@gmail.com' , null , undefined , ['painting' , 'reading' , 'coding'] , { address:{
+//     city: 'karachi' , 
+//     area: 'Baloch colony'
+// } } ];
+
+// typeof method is used to check the datatype of the value.
+
+// console.log(typeof arr[0]);
+// console.log(typeof arr[1]);
+// console.log(typeof arr[2]);
+// console.log(typeof arr[3]);
+// console.log(typeof arr[4]);
+// console.log(typeof arr[5]);
+// console.log(typeof arr[6]);
+// console.log(typeof arr[7]);
+// console.log(typeof arr[8]);
+
+// let fvrFood = ['Soup' , 'Fish n Chips' , 'Beef Smash Burger' , 'Corn Dog' , 'Chicken Mandi' , 'Prawn Tampora' , 'Haleem' , 'dumplings' , 'lasagna' , 'pizza' , 'khawsa'];
+
+// delete fvrFood[4];
+// delete fvrFood[6];
+// delete fvrFood[9];
+// console.log(fvrFood);
+
+// fvrFood[11] = 'Chicken Biryani'
+
+// fvrFood[3] = 'Chawmein';
+// console.log(fvrFood);
+
+
+
+// methods => with () and after the variable => data.push() , data.pop()
+// methods => without () but before the variable => delete data , typeof data
+// property = without () but after the variable witha . => data.length
+
+
+// .push() , .pop() , shift() , unshift() , .slice() , .splice()
+
+let fvrFood = ['Soup' , 'Fish n Chips' , 'Beef Smash Burger' , 'Corn Dog' , 'Chicken Mandi' , 'Prawn Tampora' , 'Haleem' , 'dumplings' , 'lasagna' , 'pizza' , 'khawsa'];
+
+fvrFood.shift();
+fvrFood.shift();
+
+fvrFood.unshift('fried Rice' , 'taragon Steak');
+console.log(fvrFood);
+
+
+// fvrFood.pop();
+// fvrFood.pop();
+// fvrFood.pop();
+// fvrFood.pop();
+
+// fvrFood.push('Chicken Biryani' , 'Alfredo Pasta' , 'Chicken chesse Burger');
+
+
+
