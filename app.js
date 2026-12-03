@@ -350,13 +350,13 @@
 
 // .push() , .pop() , shift() , unshift() , .slice() , .splice()
 
-let fvrFood = ['Soup' , 'Fish n Chips' , 'Beef Smash Burger' , 'Corn Dog' , 'Chicken Mandi' , 'Prawn Tampora' , 'Haleem' , 'dumplings' , 'lasagna' , 'pizza' , 'khawsa'];
+// let fvrFood = ['Soup' , 'Fish n Chips' , 'Beef Smash Burger' , 'Corn Dog' , 'Chicken Mandi' , 'Prawn Tampora' , 'Haleem' , 'dumplings' , 'lasagna' , 'pizza' , 'khawsa'];
 
-fvrFood.shift();
-fvrFood.shift();
+// fvrFood.shift();
+// fvrFood.shift();
 
-fvrFood.unshift('fried Rice' , 'taragon Steak');
-console.log(fvrFood);
+// fvrFood.unshift('fried Rice' , 'taragon Steak');
+// console.log(fvrFood);
 
 
 // fvrFood.pop();
@@ -365,6 +365,38 @@ console.log(fvrFood);
 // fvrFood.pop();
 
 // fvrFood.push('Chicken Biryani' , 'Alfredo Pasta' , 'Chicken chesse Burger');
+// splice remove :-
+
+// let days = ['Monday' , 'Tuesday' , 'Wednesday' , 'Birthday', 'Thursday' , 'Friday' , 'Saturday' , 'Sunday'];
+
+// days.splice(5,3)
+
+// console.log(days);
+
+// splice add :-
+
+// let colors = ['red' , 'pink' , 'black' , 'purple' , 'white' , 'yellow'];
+
+// colors.splice(2,0, 'orange' , 'blue' , 'lilac');
+// console.log(colors);
+
+// splice add and delete :-
+
+// let letters = ['H' , 'J' ,7 ,9 ,'F' , 'S' , 'E' , 'M' , 'T'];
+// letters.splice(2,2);
+// letters.splice(5,0,'A','U','K');
+// console.log(letters);
+
+// let fruits = ['apple' , 'mango' , 'avacado' , 'dragon fruit' , 'blueBerry', 'peach' , 'lychee', 'banana', 'waterMelon' , 'grapes','pomigranet'];
+
+// let unCommon = fruits.slice(2,7);
+// unCommon.splice(3,1);
+// console.log(unCommon);
 
 
+// for loop, while loop , do While loop
+// for Of Loop , For In Loop , For Each Loop
 
+for(let i = 1; i<=3000; i++){
+    document.write(i,') Sheikh Hafsa Nadeem<br>');
+}
