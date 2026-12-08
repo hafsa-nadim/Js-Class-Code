@@ -397,6 +397,36 @@
 // for loop, while loop , do While loop
 // for Of Loop , For In Loop , For Each Loop
 
-for(let i = 1; i<=3000; i++){
-    document.write(i,') Sheikh Hafsa Nadeem<br>');
+// for(let i = 1; i<=3000; i++){
+//     document.write(i,') Sheikh Hafsa Nadeem<br>');
+// }
+
+// let text = 'JavaScript 2k26';
+
+// for(let i = 20; i >= 1; i--){
+//     console.log(i + ')' + text);    
+// }
+
+// for(let i = 1; i<=30; i++){
+//     if(i%2==0){
+//         console.log(i + ') Even');
+//     }
+//     else{
+//         console.log(i + ') Odd');
+//     }
+// }
+
+// let names = ['Nadeem' , 'Hafsa' , 'Iqra' , 'Taha' , 'Unaib' , 'Erum' , 'Areeba' , 'Maryam'];
+// let idNo = [6789 , 5786 , 6679 , 2233, 7889 , 5699 , 3467 , 7809];
+
+// for(let i = 0; i<names.length; i++){
+//     document.write("<b>Student Name: </b>" , names[i] , "<br>" , '<b>Id No: </b>', idNo[i], '<br>');
+// }
+
+let num = +prompt('Enter Any Number You Want: 💗');
+let range = +prompt('Enter the range of the table: ');
+for(let i = 1; i<=range; i++){
+  document.write(num , ' X ' , i , ' = ' , num*i , '<br>')
 }
+
+// 2 X 1 = 2
