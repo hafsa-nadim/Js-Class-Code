@@ -423,10 +423,47 @@
 //     document.write("<b>Student Name: </b>" , names[i] , "<br>" , '<b>Id No: </b>', idNo[i], '<br>');
 // }
 
-let num = +prompt('Enter Any Number You Want: 💗');
-let range = +prompt('Enter the range of the table: ');
-for(let i = 1; i<=range; i++){
-  document.write(num , ' X ' , i , ' = ' , num*i , '<br>')
-}
+// let num = +prompt('Enter Any Number You Want: 💗');
+// let range = +prompt('Enter the range of the table: ');
+// for(let i = 1; i<=range; i++){
+//   document.write(num , ' X ' , i , ' = ' , num*i , '<br>')
+// }
 
 // 2 X 1 = 2
+
+// let check = prompt('Enter Your City Name: ').toLowerCase();
+// let cleanestCity = ['islamabad' , 'lahore' , 'quetta' , 'murree' , 'peshawar' , 'kashmir' , 'hydrabad'];
+// let matchFound = false;
+
+// for(let i = 0; i<cleanestCity.length; i++){
+//   if(check === cleanestCity[i]){
+//     matchFound = true;
+//     document.write('Your City is One of the cleanest city ❤️');
+//     break;
+//   }
+// }
+
+// if(!matchFound){
+//   document.write('Sorry , Its Not In The List');
+// }
+
+let studId = [87319 , 74373  , 37839 , 89232 , 24783 , 88086 , 66780 , 55798];
+let ranks = ['1<sup>st</sup>' , '2<sup>nd</sup>' , '3<sup>rd</sup>'];
+let studRank = false;
+let checkId = +prompt('Enter Your Correct Id No: ');
+
+for(let i = 0; i < studId.length; i++){
+if(checkId === studId[i]){
+  studRank = true;
+   if(i<3){
+     document.write('Congratulations You Got ', ranks[i] , ' -Position')
+   }
+   else{
+     document.write('Congrats You Pass!');
+   }
+   break;
+}
+}
+if(!studRank){
+  document.write('Better Luck Next Time!');
+}
