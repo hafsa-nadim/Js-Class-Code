@@ -447,23 +447,59 @@
 //   document.write('Sorry , Its Not In The List');
 // }
 
-let studId = [87319 , 74373  , 37839 , 89232 , 24783 , 88086 , 66780 , 55798];
-let ranks = ['1<sup>st</sup>' , '2<sup>nd</sup>' , '3<sup>rd</sup>'];
-let studRank = false;
-let checkId = +prompt('Enter Your Correct Id No: ');
+// let studId = [87319 , 74373  , 37839 , 89232 , 24783 , 88086 , 66780 , 55798];
+// let ranks = ['1<sup>st</sup>' , '2<sup>nd</sup>' , '3<sup>rd</sup>'];
+// let studRank = false;
+// let checkId = +prompt('Enter Your Correct Id No: ');
 
-for(let i = 0; i < studId.length; i++){
-if(checkId === studId[i]){
-  studRank = true;
-   if(i<3){
-     document.write('Congratulations You Got ', ranks[i] , ' -Position')
-   }
-   else{
-     document.write('Congrats You Pass!');
-   }
-   break;
-}
-}
-if(!studRank){
-  document.write('Better Luck Next Time!');
-}
+// for(let i = 0; i < studId.length; i++){
+// if(checkId === studId[i]){
+//   studRank = true;
+//    if(i<3){
+//      document.write('Congratulations You Got ', ranks[i] , '-Position')
+//    }
+//    else{
+//      document.write('Congrats You Pass!');
+//    }
+//    break;
+// }
+// }
+// if(!studRank){
+//   document.write('Better Luck Next Time!');
+// }
+
+// let count = 0;
+
+// function increment(){
+//  count++;
+// document.getElementById('count').textContent = count;
+// }
+
+// function decrement(){
+//   count--;
+//   document.getElementById('count').textContent = count;
+// }
+
+// function reset(){
+//   count = 0;
+//   document.getElementById('count').textContent = count;
+// }
+
+let range = Math.floor(Math.random() * 10) + 1;
+console.log(range);
+
+// There are 2 types of Model In Js.
+
+// 1)DOM(Document Object Model) 
+// 2)BOM (Browser Object Model)
+
+// There are 8 types of DOM methods :-
+
+// document.getElementById();
+// document.getElementsByClassName();	
+// document.getElementsByTagName();
+// document.querySelector()
+// document.querySelectorAll()
+// document.getElementsByName()
+// document.closest()
+// document.matches()
