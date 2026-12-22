@@ -485,8 +485,8 @@
 //   document.getElementById('count').textContent = count;
 // }
 
-let range = Math.floor(Math.random() * 10) + 1;
-console.log(range);
+// let range = Math.floor(Math.random() * 10) + 1;
+// console.log(range);
 
 // There are 2 types of Model In Js.
 
@@ -503,3 +503,27 @@ console.log(range);
 // document.getElementsByName()
 // document.closest()
 // document.matches()
+
+// console.log(Math.floor(-67.000008)); //-68
+// console.log(Math.ceil(8.67)); //9
+// console.log(Math.round(78.1003)); //78
+// console.log(Math.ceil(38.45).toFixed(4));//39.0000
+// console.log(Math.round(-77.89)); //-78
+// console.log(Math.ceil(-569.689)); //569
+
+// let score = +prompt('Enter Your rating :-');
+// let stars = Math.round(score);
+// document.write('<b>Rating: </b>','⭐'.repeat(stars));
+
+// charAt()
+
+// let text = 'JavaScipt is a very vast programming language';
+// console.log(text.charAt(8));
+
+// indexOf()
+
+// let para =`A jAv paragraph is a self-contained section of writing—usually one or more sentences—that focuses on jav a single main idea or point, Jav marked visually by indentation or a blank line. As a verb, it means to write in paragraphs or jaV divide text into jav them.`;
+
+// console.log(para.lastIndexOf('jav'));
+// console.log(para.indexOf('jaV'));
+
