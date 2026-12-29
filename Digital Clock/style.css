@@ -1,0 +1,10 @@
+h1{
+    font-size: 55px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    color: peru;
+}
+#clock{
+    font-size: 40px;
+    color: black;
+}
