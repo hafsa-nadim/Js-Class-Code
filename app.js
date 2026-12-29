@@ -527,3 +527,34 @@
 // console.log(para.lastIndexOf('jav'));
 // console.log(para.indexOf('jaV'));
 
+
+// let currentMonth = new Date().getMonth();
+// let months = ['jan' , 'feb' , 'mar' , 'apr' , 'may' , ' jun' , 'jul' , 'aug' , 'sep' , 'oct' , 'nov' , 'dec'];
+// console.log(months[currentMonth]);
+
+
+
+// console.log(current.toDateString());
+// console.log(current.toLocaleDateString());
+// console.log(current.toTimeString());
+// console.log(current.toLocaleTimeString());
+
+// console.log(current.getDate());//1-31
+// console.log(current.getDay());//0-6
+// console.log(current.getFullYear());//no range
+// console.log(current.getHours());//0-23
+// console.log(current.getMonth());//0-11
+// console.log(current.getMinutes());//0-59
+// console.log(current.getMilliseconds());//0-999
+// console.log(current.getSeconds());//0-59
+// console.log(current.getTime());//unpredictable
+
+let current = new Date();
+current.setMonth(6);
+console.log(current);
+// console.log(current.setDate());
+// console.log(current.setHours());
+// console.log(current.setMilliseconds());
+// console.log(current.setMinutes());
+// console.log(current.setMonth());
+// console.log(current.setSeconds());
