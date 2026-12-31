@@ -558,3 +558,42 @@ console.log(current);
 // console.log(current.setMinutes());
 // console.log(current.setMonth());
 // console.log(current.setSeconds());
+
+let day = prompt('What day is today ?').toLowerCase();
+
+switch(day){
+
+    case 'monday':
+        alert('Start of Week!');
+    break;
+
+     case 'tuesday':
+        alert('Second day of week');
+    break;
+
+     case 'wednesday':
+        alert('third of Week!');
+    break;
+
+    default:
+        alert('not a correct day');
+        break;
+
+     case 'thursday':
+        alert('forth of Week!');
+    break;
+
+     case 'friday':
+        alert('fifth day of Week!');
+    break;
+
+     case 'saturday':
+        alert('six day of Week!');
+    break;
+
+     case 'sunday':
+        alert('seven of Week!');
+    break;
+
+    
+}
